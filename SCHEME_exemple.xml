@@ -1,5 +1,5 @@
 
-<database name="agenda23" user="carles" passwd="43qw54r" collate="utf8_spanish_ci">
+<database name="agenda28" user="carles" passwd="43qw54r" collate="utf8_spanish_ci">
 
 	<table name="agenda_contactes">
 		<!-- <item name="ID0" type="int(12)" value="NOT NULL AUTO_INCREMENT"></item> NOT NECESSARY !! -->

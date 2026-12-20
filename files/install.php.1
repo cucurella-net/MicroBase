@@ -1,5 +1,5 @@
 <?php
-# (c) 2022, Carles Bataller Cucurella  <cucurella@gmail.com>
+# (c) 2025, Carles Bataller Cucurella  <cucurella@gmail.com>
 # http://www.cucurella.net/soft/microbase/
 # Released under the license GPL 2.0
 
@@ -8,7 +8,7 @@ require("config.inc.php");
 require("cap.php");
 
 
-print "<h2>${project_name} install</h2>";
+print "<h2>{$project_name} install</h2>";
 
 
 // form enviat?
@@ -85,32 +85,32 @@ if ($amagat == "3344") {
 
 
 		// database exists?
-		$object = mysqli_query($link, "SHOW DATABASES LIKE '${db_name}';");
+		$object = mysqli_query($link, "SHOW DATABASES LIKE '{$db_name}';");
 
 		if ($object -> {"num_rows"} == 0) {
-			print "<p>Database <b>${db_name}</b> not exists, creating...</p>\n";
+			print "<p>Database <b>{$db_name}</b> not exists, creating...</p>\n";
 		} else {
-			print "<p>Database <b>${db_name}</b> already exists.</p>\n";
+			print "<p>Database <b>{$db_name}</b> already exists.</p>\n";
 		}
 
 
 
 		// create database if not exists
-		$result = mysqli_query($link,"CREATE DATABASE IF NOT EXISTS ${db_name};");
+		$result = mysqli_query($link,"CREATE DATABASE IF NOT EXISTS {$db_name};");
 
 		if ($result) {
-			print "<p>Create database <b>${db_name}</b> if not exists ... <b>[ OK ]</b></p>\n";
+			print "<p>Create database <b>{$db_name}</b> if not exists ... <b>[ OK ]</b></p>\n";
 		} else {
-			print "<p>Create database <b>${db_name}</b> if not exists ... <b>[ ERROR ]</b></p>\n";
+			print "<p>Create database <b>{$db_name}</b> if not exists ... <b>[ ERROR ]</b></p>\n";
 			die("</body>\n</html>");
 		}
 
 
 
 		// privileges to user
-		$ordre_1 = "CREATE USER IF NOT EXISTS '${db_user}'@'${server}' IDENTIFIED BY 'fZyR34H3n5Kn2_';";
-		$ordre_2 = "ALTER USER '${db_user}'@'${server}' IDENTIFIED BY '$db_passwd';";
-		$ordre_3 = "GRANT ALL PRIVILEGES ON ${db_name}.* TO '${db_user}'@'${server}';";
+		$ordre_1 = "CREATE USER IF NOT EXISTS '{$db_user}'@'{$server}' IDENTIFIED BY 'fZyR34H3n5Kn2_';";
+		$ordre_2 = "ALTER USER '{$db_user}'@'{$server}' IDENTIFIED BY '$db_passwd';";
+		$ordre_3 = "GRANT ALL PRIVILEGES ON {$db_name}.* TO '{$db_user}'@'{$server}';";
 
 
 
@@ -123,29 +123,29 @@ if ($amagat == "3344") {
 
 		// resultat
 		if (($resultat_ordre_1) && ($resultat_ordre_2) && ($resultat_ordre_3)  ) {
-			print "<p>Create MySQL user ${db_user} for database ${db_name} in localhost ... <b>[ OK ]</b></p>\n";
+			print "<p>Create MySQL user {$db_user} for database {$db_name} in localhost ... <b>[ OK ]</b></p>\n";
 		} else {
 			if ($resultat_ordre_1) {
-				print "<p>Create MySQL user ${db_user} ... <b>[ OK ]</b></p>\n";
+				print "<p>Create MySQL user {$db_user} ... <b>[ OK ]</b></p>\n";
 			} else {
-				print "<p>Create MySQL user ${db_user} ... <b>[ ERROR ]</b></p>\n";
+				print "<p>Create MySQL user {$db_user} ... <b>[ ERROR ]</b></p>\n";
 			}
 			if ($resultat_ordre_2) {
-				print "<p>Set password MySQL user ${db_user} ... <b>[ OK ]</b></p>\n";
+				print "<p>Set password MySQL user {$db_user} ... <b>[ OK ]</b></p>\n";
 			} else {
-				print "<p>Set password MySQL user ${db_user} ... <b>[ ERROR ]</b><br>\n";
+				print "<p>Set password MySQL user {$db_user} ... <b>[ ERROR ]</b><br>\n";
 
 				print "<span style='margin-left: 30px;'>(this password probably does not comply with MySQL's password security policy)</span><br>\n";
 				print "<span style='margin-left: 30px;'>(try a more complex password)</span></p>\n";
 			}
 			if ($resultat_ordre_3) {
-				print "<p>Assign privileges to MySQL user ${db_user} for database ${db_name} ... <b>[ OK ]</b></p>\n";
+				print "<p>Assign privileges to MySQL user {$db_user} for database {$db_name} ... <b>[ OK ]</b></p>\n";
 			} else {
-				print "<p>Assign privileges to MySQL user ${db_user} for database ${db_name} ... <b>[ ERROR ]</b></p>\n";
+				print "<p>Assign privileges to MySQL user {$db_user} for database {$db_name} ... <b>[ ERROR ]</b></p>\n";
 			}
 
 			print "<p>&nbsp;</p>\n";
-			print "<p><b>ERROR:</b> Could not create MySQL user ${db_user} for database ${db_name} on localhost !</p>\n";
+			print "<p><b>ERROR:</b> Could not create MySQL user {$db_user} for database {$db_name} on localhost !</p>\n";
 			die("</body>\n</html>");
 		}
 

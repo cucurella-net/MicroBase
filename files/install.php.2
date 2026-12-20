@@ -19,24 +19,24 @@
 	if ($overwrite == "si") {
 		$content3 = "<?php\n\n";
 		$content3 .= "### database\n";
-		$content3 .= "\$db_name = \"${db_name}\";\n\n";
+		$content3 .= "\$db_name = \"{$db_name}\";\n\n";
 		$content3 .= "### user database\n";
-		$content3 .= "\$db_user = \"${db_user}\";\n\n";
+		$content3 .= "\$db_user = \"{$db_user}\";\n\n";
 		$content3 .= "### password user database\n";
-		$content3 .= "\$db_passwd = \"${db_passwd}\";\n\n";
+		$content3 .= "\$db_passwd = \"{$db_passwd}\";\n\n";
 		$content3 .= "### project name\n";
-		$content3 .= "\$project_name = \"${project_name}\";\n\n";
+		$content3 .= "\$project_name = \"{$project_name}\";\n\n";
 		if (isset($table0)) {
 			$content3 .= "### table0\n";
-			$content3 .= "\$table0 = \"${table0}\";\n\n";
+			$content3 .= "\$table0 = \"{$table0}\";\n\n";
 		}
 		if (isset($table1)) {
 			$content3 .= "### table1\n";
-			$content3 .= "\$table1 = \"${table1}\";\n\n";
+			$content3 .= "\$table1 = \"{$table1}\";\n\n";
 		}
 		if (isset($table2)) {
 			$content3 .= "### table2\n";
-			$content3 .= "\$table2 = \"${table2}\";\n\n";
+			$content3 .= "\$table2 = \"{$table2}\";\n\n";
 		}
 		$content3 .= "### server\n";
 		$content3 .= "if (file_exists(\"../server.inc.php\")) {\n";
@@ -66,7 +66,7 @@
 
 if (file_exists("INSTALL.txt")) {
 	print "<p>&nbsp;</p>\n";
-	print "<p>Project <a href='index.php'><b>${project_name}</b></a> is already installed !</p>\n";
+	print "<p>Project <a href='index.php'><b>{$project_name}</b></a> is already installed !</p>\n";
 	print "</body>\n</html>\n";
 	exit;
 }

@@ -1,5 +1,5 @@
 <?php
-# (c) 2017, Carles Bataller Cucurella  <cucurella@gmail.com>
+# (c) 2025, Carles Bataller Cucurella  <cucurella@gmail.com>
 # http://www.cucurella.net/soft/microbase/
 # Released under the license GPL 2.0
 
@@ -8,7 +8,7 @@ include("config.inc.php");
 include("cap.php");
 
 
-print "<h2>Protect web access to <span style='color: green;'>${project_name}</span> with username and password.</h2>\n";
+print "<h2>Protect web access to <span style='color: green;'>{$project_name}</span> with username and password.</h2>\n";
 print "<p>&nbsp;</p>\n";
 
 
@@ -39,10 +39,10 @@ function protect_detect($arxiu) {
 
 
 	if ($enc_type == "basic") {
-		return "1;${frase}";
+		return "1;{$frase}";
 	}		
 	if ($enc_type == "digest") {
-		return "2;${frase}";
+		return "2;{$frase}";
 	}
 }
 
@@ -105,8 +105,8 @@ if ($usuari_) {
 		if ($protect_type == "basic") {
 			// AuthType Basic
 			fwrite($fp, "AuthType Basic\n");
-			fwrite($fp, "AuthUserFile \"${actual_dir}/.htpasswd\"\n");
-			fwrite($fp, "AuthName \"${missatge}\"\n");
+			fwrite($fp, "AuthUserFile \"{$actual_dir}/.htpasswd\"\n");
+			fwrite($fp, "AuthName \"{$missatge}\"\n");
 			fwrite($fp, "require valid-user\n");
 			fwrite($fp, "Satisfy all\n");
 		}
@@ -115,8 +115,8 @@ if ($usuari_) {
 			// AuthType Digest
 			fwrite($fp, "AuthType Digest\n");
 			fwrite($fp, "AuthDigestProvider file\n");
-			fwrite($fp, "AuthUserFile \"${actual_dir}/.htpasswd\"\n");
-			fwrite($fp, "AuthName \"${missatge}\"\n");
+			fwrite($fp, "AuthUserFile \"{$actual_dir}/.htpasswd\"\n");
+			fwrite($fp, "AuthName \"{$missatge}\"\n");
 			fwrite($fp, "Require valid-user\n");
 			fwrite($fp, "Satisfy all\n");
 		}
@@ -151,11 +151,11 @@ if ($usuari_) {
 	if ($fp) {
 		if ($protect_type == "basic") {
 			// AuthType Basic
-			fwrite($fp, "${usuari}:${passwd_encr}\n");
+			fwrite($fp, "{$usuari}:{$passwd_encr}\n");
 		}
 		if ($protect_type == "digest") {
 			// AuthType Digest
-			fwrite($fp, "${output}\n");
+			fwrite($fp, "{$output}\n");
 		}
 
 		fclose($fp);
@@ -265,9 +265,9 @@ print "<p>&nbsp;</p>\n";
 	<td style="text-align: right;">Welcome message:</td>
 <?php
 if (($protect_type == 1) || ($protect_type == 2)) {
-	print "<td style='text-align: left;'><input type='text' name='missatge' value=\"${protect_frase}\" size='36' maxlength='35' pattern=\"[A-Za-z0-9 _-]{10,35}\" title=\"Welcome message between 10 and 35 characters with no strange character\" required></td>\n";
+	print "<td style='text-align: left;'><input type='text' name='missatge' value=\"{$protect_frase}\" size='36' maxlength='35' pattern=\"[A-Za-z0-9 _-]{10,35}\" title=\"Welcome message between 10 and 35 characters with no strange character\" required></td>\n";
 } else {
-	print "<td style='text-align: left;'><input type='text' name='missatge' value=\"Welcome to ${project_name}\" size='36' maxlength='35' pattern=\"[A-Za-z0-9 _-]{10,35}\" title=\"Welcome message between 10 and 35 characters with no strange character\" required></td>\n";
+	print "<td style='text-align: left;'><input type='text' name='missatge' value=\"Welcome to {$project_name}\" size='36' maxlength='35' pattern=\"[A-Za-z0-9 _-]{10,35}\" title=\"Welcome message between 10 and 35 characters with no strange character\" required></td>\n";
 }
 
 ?>

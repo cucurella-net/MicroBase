@@ -252,7 +252,7 @@ pre {
 
 
 /* columna par (dreta) */
-#etiq td:nth-child(2n+1) {
+#etiq td:nth-child(4) {
 	text-align: center;
 }
 
@@ -264,7 +264,7 @@ pre {
 
 .inline {
 	display: inline-block;
-	vertical-align: bottom;
+	vertical-align: middle;
 	/*border: 1px solid;*/
 }
 

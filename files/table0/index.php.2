@@ -31,7 +31,7 @@ $n = 0;
 
 while ($fila = mysqli_fetch_array($resultado)) {
 	$elem = $fila[0];
-	//print "item${n} -> ${elem}<br>\n";
+	//print "item{$n} -> {$elem}<br>\n";
 	
 	if ($n == 1) {
 		$item1 = $elem;
@@ -54,8 +54,8 @@ $resultado = mysqli_query($link,$consulta);
 print "<table id='etiq'>\n";
 print "<tr>\n";
 print "	<td>num</td>\n";
-print "	<td>${item1}</td>\n";
-print "	<td>${item2}</td>\n";
+print "	<td>{$item1}</td>\n";
+print "	<td>{$item2}</td>\n";
 print "	<td>&nbsp;</td>\n";
 print "</tr>\n";
 
@@ -69,10 +69,10 @@ while ($fila = mysqli_fetch_array($resultado)) {
 
 	// sortida HTML
 	print "<tr>\n";
-	print "	<td>${num}</td>\n";
-	print "	<td><a href=\"edit.php?ID0=${ID0}\"><b>${item1_value}</b></a></td>\n";
-	print "	<td>${item2_value}</td>\n";
-	print "	<td><a href=\"delete.php?ID0=${ID0}\" title=\"Delete\">[delete]</a></td>\n";
+	print "	<td>{$num}</td>\n";
+	print "	<td><a href=\"edit.php?ID0={$ID0}\"><b>{$item1_value}</b></a></td>\n";
+	print "	<td>{$item2_value}</td>\n";
+	print "	<td><a href=\"delete.php?ID0={$ID0}\" title=\"Delete\">[delete]</a></td>\n";
 	print "</tr>\n";
 	
 	$num++;

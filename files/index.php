@@ -1,5 +1,5 @@
 <?php
-# (c) 2017, Carles Bataller Cucurella  <cucurella@gmail.com>
+# (c) 2025, Carles Bataller Cucurella  <cucurella@gmail.com>
 # http://www.cucurella.net/soft/microbase/
 # Released under the license GPL 2.0
 
@@ -7,13 +7,13 @@ require("config.inc.php");
 require("cap.php");
 
 print "<h3>MicroBase</h3>\n";
-print "<h1>${project_name}</h1>\n";
+print "<h1>{$project_name}</h1>\n";
 
 
 
 if (! file_exists("INSTALL.txt")) {
 	print "<p>&nbsp;</p>\n";
-	print "<p><b>ATTENTION: project <span style='color: green;'>${project_name}</span> is not installed !</b></p>\n";
+	print "<p><b>ATTENTION: project <span style='color: green;'>{$project_name}</span> is not installed !</b></p>\n";
 	print "<p><a href='install.php'><b>install now</b></a></p>\n";
 	print "</body>\n</html>\n";
 	exit;

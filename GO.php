@@ -1,5 +1,5 @@
 <?php
-# Copyright © 2017-2022, Carles Bataller Cucurella  <cucurella@gmail.com>
+# Copyright © 2017-2025, Carles Bataller Cucurella  <cucurella@gmail.com>
 # http://www.cucurella.net/soft/microbase/
 # Released under the license GPL 2.0
 
@@ -16,7 +16,7 @@ print "==============================\n\n";
 if (isset($argv[1])) {
 	$project = $argv[1];
 } else {
-	print " Copyright © 2017-2022 Carles Bataller Cucurella <cucurella@gmail.com>\n";
+	print " Copyright © 2017-2025 Carles Bataller Cucurella <cucurella@gmail.com>\n";
 	print " http://www.cucurella.net/soft/microbase/\n";
 	print " Released under the license GPL 2.0\n\n\n";
 
@@ -41,7 +41,7 @@ if (is_dir($project)) {
 if (file_exists("$project/SCHEME.xml")) {
 	if ((file_exists("$project/config.inc.php")) && (file_exists("$project/connect.inc.php"))) {
 		echo "Project '$project' already exists !\n";
-		echo "Please, delete or rename directory '${project}', or use another project name.\n\n";
+		echo "Please, delete or rename directory '{$project}', or use another project name.\n\n";
 	} else {
 		echo "Please, run:  php FILES.php \"$project\"\n\n";
 	}	
@@ -126,7 +126,7 @@ if (file_exists("$project/SCHEME.xml")) {
 			print "Now...\n";
 			print "  1- edit  '$project/SCHEME.xml'  and configure yours database and tables\n";
 			print "  2- exec:  php FILES.php \"$project\"  to create php files\n";
-			print "  3- go to:  '${project}/install.php'  with a browser for install project\n\n";
+			print "  3- go to:  '{$project}/install.php'  with a browser for install project\n\n";
 		} else {
 			print "ERROR creating '$project/SCHEME.xml' file !\n\n";
 			exit;

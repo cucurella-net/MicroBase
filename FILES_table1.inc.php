@@ -1,5 +1,5 @@
 <?php
-# Copyright © 2017, Carles Bataller Cucurella  <cucurella@gmail.com>
+# Copyright © 2025, Carles Bataller Cucurella  <cucurella@gmail.com>
 # http://www.cucurella.net/soft/microbase/
 # Released under the license GPL 2.0
 
@@ -51,7 +51,7 @@ if (isset($xml->table[1]['name'])) {
 	$fp = fopen("$config", "a");
 	if ($fp) {
 		fwrite($fp, "### table1\n");
-		fwrite($fp, "\$table1 = \"${table1_name}\";\n\n");
+		fwrite($fp, "\$table1 = \"{$table1_name}\";\n\n");
 		fclose($fp);
 	}
 
@@ -166,8 +166,8 @@ if (isset($xml->table[1]['name'])) {
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
 			fwrite($fp, "  <tr>\n");
-			fwrite($fp, "    <td class=\"right\">${name}:</td>\n");
-			fwrite($fp, "    <td class=\"left\"><input type=\"text\" name=\"${name}\" size=\"40\" maxlength=\"${len}\" class=\"form\" required></td>\n");
+			fwrite($fp, "    <td class=\"right\">{$name}:</td>\n");
+			fwrite($fp, "    <td class=\"left\"><input type=\"text\" name=\"{$name}\" size=\"40\" maxlength=\"{$len}\" class=\"form\" required></td>\n");
 			fwrite($fp, "  </tr>\n");
 			fclose($fp);
 		}
@@ -184,8 +184,8 @@ if (isset($xml->table[1]['name'])) {
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
 			fwrite($fp, "  <tr>\n");
-			fwrite($fp, "    <td class=\"right\">${name}:</td>\n");
-			fwrite($fp, "    <td class=\"left\"><input type=\"text\" name=\"${name}\" size=\"40\" maxlength=\"${len}\" class=\"form\"></td>\n");
+			fwrite($fp, "    <td class=\"right\">{$name}:</td>\n");
+			fwrite($fp, "    <td class=\"left\"><input type=\"text\" name=\"{$name}\" size=\"40\" maxlength=\"{$len}\" class=\"form\"></td>\n");
 			fwrite($fp, "  </tr>\n");
 			fclose($fp);
 		}
@@ -202,8 +202,8 @@ if (isset($xml->table[1]['name'])) {
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
 			fwrite($fp, "  <tr>\n");
-			fwrite($fp, "    <td class=\"right\">${name}:</td>\n");
-			fwrite($fp, "    <td class=\"left\"><input type=\"text\" name=\"${name}\" size=\"40\" maxlength=\"${len}\" class=\"form\"></td>\n");
+			fwrite($fp, "    <td class=\"right\">{$name}:</td>\n");
+			fwrite($fp, "    <td class=\"left\"><input type=\"text\" name=\"{$name}\" size=\"40\" maxlength=\"{$len}\" class=\"form\"></td>\n");
 			fwrite($fp, "  </tr>\n");
 			fclose($fp);
 		}
@@ -220,8 +220,8 @@ if (isset($xml->table[1]['name'])) {
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
 			fwrite($fp, "  <tr>\n");
-			fwrite($fp, "    <td class=\"right\">${name}:</td>\n");
-			fwrite($fp, "    <td class=\"left\"><input type=\"text\" name=\"${name}\" size=\"40\" maxlength=\"${len}\" class=\"form\"></td>\n");
+			fwrite($fp, "    <td class=\"right\">{$name}:</td>\n");
+			fwrite($fp, "    <td class=\"left\"><input type=\"text\" name=\"{$name}\" size=\"40\" maxlength=\"{$len}\" class=\"form\"></td>\n");
 			fwrite($fp, "  </tr>\n");
 			fclose($fp);
 		}
@@ -238,8 +238,8 @@ if (isset($xml->table[1]['name'])) {
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
 			fwrite($fp, "  <tr>\n");
-			fwrite($fp, "    <td class=\"right\">${name}:</td>\n");
-			fwrite($fp, "    <td class=\"left\"><input type=\"text\" name=\"${name}\" size=\"40\" maxlength=\"${len}\" class=\"form\"></td>\n");
+			fwrite($fp, "    <td class=\"right\">{$name}:</td>\n");
+			fwrite($fp, "    <td class=\"left\"><input type=\"text\" name=\"{$name}\" size=\"40\" maxlength=\"{$len}\" class=\"form\"></td>\n");
 			fwrite($fp, "  </tr>\n");
 			fclose($fp);
 		}
@@ -256,8 +256,8 @@ if (isset($xml->table[1]['name'])) {
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
 			fwrite($fp, "  <tr>\n");
-			fwrite($fp, "    <td class=\"right\">${name}:</td>\n");
-			fwrite($fp, "    <td class=\"left\"><input type=\"text\" name=\"${name}\" size=\"40\" maxlength=\"${len}\" class=\"form\"></td>\n");
+			fwrite($fp, "    <td class=\"right\">{$name}:</td>\n");
+			fwrite($fp, "    <td class=\"left\"><input type=\"text\" name=\"{$name}\" size=\"40\" maxlength=\"{$len}\" class=\"form\"></td>\n");
 			fwrite($fp, "  </tr>\n");
 			fclose($fp);
 		}
@@ -274,8 +274,8 @@ if (isset($xml->table[1]['name'])) {
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
 			fwrite($fp, "  <tr>\n");
-			fwrite($fp, "    <td class=\"right\">${name}:</td>\n");
-			fwrite($fp, "    <td class=\"left\"><input type=\"text\" name=\"${name}\" size=\"40\" maxlength=\"${len}\" class=\"form\"></td>\n");
+			fwrite($fp, "    <td class=\"right\">{$name}:</td>\n");
+			fwrite($fp, "    <td class=\"left\"><input type=\"text\" name=\"{$name}\" size=\"40\" maxlength=\"{$len}\" class=\"form\"></td>\n");
 			fwrite($fp, "  </tr>\n");
 			fclose($fp);
 		}
@@ -292,8 +292,8 @@ if (isset($xml->table[1]['name'])) {
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
 			fwrite($fp, "  <tr>\n");
-			fwrite($fp, "    <td class=\"right\">${name}:</td>\n");
-			fwrite($fp, "    <td class=\"left\"><input type=\"text\" name=\"${name}\" size=\"40\" maxlength=\"${len}\" class=\"form\"></td>\n");
+			fwrite($fp, "    <td class=\"right\">{$name}:</td>\n");
+			fwrite($fp, "    <td class=\"left\"><input type=\"text\" name=\"{$name}\" size=\"40\" maxlength=\"{$len}\" class=\"form\"></td>\n");
 			fwrite($fp, "  </tr>\n");
 			fclose($fp);
 		}
@@ -310,8 +310,8 @@ if (isset($xml->table[1]['name'])) {
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
 			fwrite($fp, "  <tr>\n");
-			fwrite($fp, "    <td class=\"right\">${name}:</td>\n");
-			fwrite($fp, "    <td class=\"left\"><input type=\"text\" name=\"${name}\" size=\"40\" maxlength=\"${len}\" class=\"form\"></td>\n");
+			fwrite($fp, "    <td class=\"right\">{$name}:</td>\n");
+			fwrite($fp, "    <td class=\"left\"><input type=\"text\" name=\"{$name}\" size=\"40\" maxlength=\"{$len}\" class=\"form\"></td>\n");
 			fwrite($fp, "  </tr>\n");
 			fclose($fp);
 		}
@@ -328,8 +328,8 @@ if (isset($xml->table[1]['name'])) {
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
 			fwrite($fp, "  <tr>\n");
-			fwrite($fp, "    <td class=\"right\">${name}:</td>\n");
-			fwrite($fp, "    <td class=\"left\"><input type=\"text\" name=\"${name}\" size=\"40\" maxlength=\"${len}\" class=\"form\"></td>\n");
+			fwrite($fp, "    <td class=\"right\">{$name}:</td>\n");
+			fwrite($fp, "    <td class=\"left\"><input type=\"text\" name=\"{$name}\" size=\"40\" maxlength=\"{$len}\" class=\"form\"></td>\n");
 			fwrite($fp, "  </tr>\n");
 			fclose($fp);
 		}
@@ -346,8 +346,8 @@ if (isset($xml->table[1]['name'])) {
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
 			fwrite($fp, "  <tr>\n");
-			fwrite($fp, "    <td class=\"right\">${name}:</td>\n");
-			fwrite($fp, "    <td class=\"left\"><input type=\"text\" name=\"${name}\" size=\"40\" maxlength=\"${len}\" class=\"form\"></td>\n");
+			fwrite($fp, "    <td class=\"right\">{$name}:</td>\n");
+			fwrite($fp, "    <td class=\"left\"><input type=\"text\" name=\"{$name}\" size=\"40\" maxlength=\"{$len}\" class=\"form\"></td>\n");
 			fwrite($fp, "  </tr>\n");
 			fclose($fp);
 		}
@@ -364,8 +364,8 @@ if (isset($xml->table[1]['name'])) {
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
 			fwrite($fp, "  <tr>\n");
-			fwrite($fp, "    <td class=\"right\">${name}:</td>\n");
-			fwrite($fp, "    <td class=\"left\"><input type=\"text\" name=\"${name}\" size=\"40\" maxlength=\"${len}\" class=\"form\"></td>\n");
+			fwrite($fp, "    <td class=\"right\">{$name}:</td>\n");
+			fwrite($fp, "    <td class=\"left\"><input type=\"text\" name=\"{$name}\" size=\"40\" maxlength=\"{$len}\" class=\"form\"></td>\n");
 			fwrite($fp, "  </tr>\n");
 			fclose($fp);
 		}
@@ -382,8 +382,8 @@ if (isset($xml->table[1]['name'])) {
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
 			fwrite($fp, "  <tr>\n");
-			fwrite($fp, "    <td class=\"right\">${name}:</td>\n");
-			fwrite($fp, "    <td class=\"left\"><input type=\"text\" name=\"${name}\" size=\"40\" maxlength=\"${len}\" class=\"form\"></td>\n");
+			fwrite($fp, "    <td class=\"right\">{$name}:</td>\n");
+			fwrite($fp, "    <td class=\"left\"><input type=\"text\" name=\"{$name}\" size=\"40\" maxlength=\"{$len}\" class=\"form\"></td>\n");
 			fwrite($fp, "  </tr>\n");
 			fclose($fp);
 		}
@@ -400,8 +400,8 @@ if (isset($xml->table[1]['name'])) {
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
 			fwrite($fp, "  <tr>\n");
-			fwrite($fp, "    <td class=\"right\">${name}:</td>\n");
-			fwrite($fp, "    <td class=\"left\"><input type=\"text\" name=\"${name}\" size=\"40\" maxlength=\"${len}\" class=\"form\"></td>\n");
+			fwrite($fp, "    <td class=\"right\">{$name}:</td>\n");
+			fwrite($fp, "    <td class=\"left\"><input type=\"text\" name=\"{$name}\" size=\"40\" maxlength=\"{$len}\" class=\"form\"></td>\n");
 			fwrite($fp, "  </tr>\n");
 			fclose($fp);
 		}
@@ -418,8 +418,8 @@ if (isset($xml->table[1]['name'])) {
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
 			fwrite($fp, "  <tr>\n");
-			fwrite($fp, "    <td class=\"right\">${name}:</td>\n");
-			fwrite($fp, "    <td class=\"left\"><input type=\"text\" name=\"${name}\" size=\"40\" maxlength=\"${len}\" class=\"form\"></td>\n");
+			fwrite($fp, "    <td class=\"right\">{$name}:</td>\n");
+			fwrite($fp, "    <td class=\"left\"><input type=\"text\" name=\"{$name}\" size=\"40\" maxlength=\"{$len}\" class=\"form\"></td>\n");
 			fwrite($fp, "  </tr>\n");
 			fclose($fp);
 		}
@@ -436,8 +436,8 @@ if (isset($xml->table[1]['name'])) {
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
 			fwrite($fp, "  <tr>\n");
-			fwrite($fp, "    <td class=\"right\">${name}:</td>\n");
-			fwrite($fp, "    <td class=\"left\"><input type=\"text\" name=\"${name}\" size=\"40\" maxlength=\"${len}\" class=\"form\"></td>\n");
+			fwrite($fp, "    <td class=\"right\">{$name}:</td>\n");
+			fwrite($fp, "    <td class=\"left\"><input type=\"text\" name=\"{$name}\" size=\"40\" maxlength=\"{$len}\" class=\"form\"></td>\n");
 			fwrite($fp, "  </tr>\n");
 			fclose($fp);
 		}
@@ -473,7 +473,7 @@ if (isset($xml->table[1]['name'])) {
 
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, "\$${name} = \$_POST['${name}'];\n");
+			fwrite($fp, "\${$name} = \$_POST['{$name}'];\n");
 			fclose($fp);
 		}
 	}
@@ -483,7 +483,7 @@ if (isset($xml->table[1]['name'])) {
 
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, "\$${name} = \$_POST['${name}'];\n");
+			fwrite($fp, "\${$name} = \$_POST['{$name}'];\n");
 			fclose($fp);
 		}
 	}
@@ -493,7 +493,7 @@ if (isset($xml->table[1]['name'])) {
 
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, "\$${name} = \$_POST['${name}'];\n");
+			fwrite($fp, "\${$name} = \$_POST['{$name}'];\n");
 			fclose($fp);
 		}
 	}
@@ -503,7 +503,7 @@ if (isset($xml->table[1]['name'])) {
 
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, "\$${name} = \$_POST['${name}'];\n");
+			fwrite($fp, "\${$name} = \$_POST['{$name}'];\n");
 			fclose($fp);
 		}
 	}
@@ -513,7 +513,7 @@ if (isset($xml->table[1]['name'])) {
 
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, "\$${name} = \$_POST['${name}'];\n");
+			fwrite($fp, "\${$name} = \$_POST['{$name}'];\n");
 			fclose($fp);
 		}
 	}
@@ -523,7 +523,7 @@ if (isset($xml->table[1]['name'])) {
 
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, "\$${name} = \$_POST['${name}'];\n");
+			fwrite($fp, "\${$name} = \$_POST['{$name}'];\n");
 			fclose($fp);
 		}
 	}
@@ -533,7 +533,7 @@ if (isset($xml->table[1]['name'])) {
 
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, "\$${name} = \$_POST['${name}'];\n");
+			fwrite($fp, "\${$name} = \$_POST['{$name}'];\n");
 			fclose($fp);
 		}
 	}
@@ -543,7 +543,7 @@ if (isset($xml->table[1]['name'])) {
 
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, "\$${name} = \$_POST['${name}'];\n");
+			fwrite($fp, "\${$name} = \$_POST['{$name}'];\n");
 			fclose($fp);
 		}
 	}
@@ -553,7 +553,7 @@ if (isset($xml->table[1]['name'])) {
 
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, "\$${name} = \$_POST['${name}'];\n");
+			fwrite($fp, "\${$name} = \$_POST['{$name}'];\n");
 			fclose($fp);
 		}
 	}
@@ -563,7 +563,7 @@ if (isset($xml->table[1]['name'])) {
 
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, "\$${name} = \$_POST['${name}'];\n");
+			fwrite($fp, "\${$name} = \$_POST['{$name}'];\n");
 			fclose($fp);
 		}
 	}
@@ -573,7 +573,7 @@ if (isset($xml->table[1]['name'])) {
 
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, "\$${name} = \$_POST['${name}'];\n");
+			fwrite($fp, "\${$name} = \$_POST['{$name}'];\n");
 			fclose($fp);
 		}
 	}
@@ -583,7 +583,7 @@ if (isset($xml->table[1]['name'])) {
 
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, "\$${name} = \$_POST['${name}'];\n");
+			fwrite($fp, "\${$name} = \$_POST['{$name}'];\n");
 			fclose($fp);
 		}
 	}
@@ -593,7 +593,7 @@ if (isset($xml->table[1]['name'])) {
 
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, "\$${name} = \$_POST['${name}'];\n");
+			fwrite($fp, "\${$name} = \$_POST['{$name}'];\n");
 			fclose($fp);
 		}
 	}
@@ -603,7 +603,7 @@ if (isset($xml->table[1]['name'])) {
 
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, "\$${name} = \$_POST['${name}'];\n");
+			fwrite($fp, "\${$name} = \$_POST['{$name}'];\n");
 			fclose($fp);
 		}
 	}
@@ -613,7 +613,7 @@ if (isset($xml->table[1]['name'])) {
 
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, "\$${name} = \$_POST['${name}'];\n");
+			fwrite($fp, "\${$name} = \$_POST['{$name}'];\n");
 			fclose($fp);
 		}
 	}
@@ -623,7 +623,7 @@ if (isset($xml->table[1]['name'])) {
 
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, "\$${name} = \$_POST['${name}'];\n");
+			fwrite($fp, "\${$name} = \$_POST['{$name}'];\n");
 			fclose($fp);
 		}
 	}
@@ -645,7 +645,7 @@ if (isset($xml->table[1]['name'])) {
 		$name = $table1_item0_name;
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, "	$name = \\\"\$${name}\\\"");
+			fwrite($fp, "	$name = \\\"\${$name}\\\"");
 			fclose($fp);
 		}
 	}
@@ -654,7 +654,7 @@ if (isset($xml->table[1]['name'])) {
 		$name = $table1_item1_name;
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, ",\n	$name = \\\"\$${name}\\\"");
+			fwrite($fp, ",\n	$name = \\\"\${$name}\\\"");
 			fclose($fp);
 		}
 	}
@@ -663,7 +663,7 @@ if (isset($xml->table[1]['name'])) {
 		$name = $table1_item2_name;
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, ",\n	$name = \\\"\$${name}\\\"");
+			fwrite($fp, ",\n	$name = \\\"\${$name}\\\"");
 			fclose($fp);
 		}
 	}
@@ -672,7 +672,7 @@ if (isset($xml->table[1]['name'])) {
 		$name = $table1_item3_name;
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, ",\n	$name = \\\"\$${name}\\\"");
+			fwrite($fp, ",\n	$name = \\\"\${$name}\\\"");
 			fclose($fp);
 		}
 	}
@@ -681,7 +681,7 @@ if (isset($xml->table[1]['name'])) {
 		$name = $table1_item4_name;
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, ",\n	$name = \\\"\$${name}\\\"");
+			fwrite($fp, ",\n	$name = \\\"\${$name}\\\"");
 			fclose($fp);
 		}
 	}
@@ -690,7 +690,7 @@ if (isset($xml->table[1]['name'])) {
 		$name = $table1_item5_name;
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, ",\n	$name = \\\"\$${name}\\\"");
+			fwrite($fp, ",\n	$name = \\\"\${$name}\\\"");
 			fclose($fp);
 		}
 	}
@@ -699,7 +699,7 @@ if (isset($xml->table[1]['name'])) {
 		$name = $table1_item6_name;
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, ",\n	$name = \\\"\$${name}\\\"");
+			fwrite($fp, ",\n	$name = \\\"\${$name}\\\"");
 			fclose($fp);
 		}
 	}
@@ -708,7 +708,7 @@ if (isset($xml->table[1]['name'])) {
 		$name = $table1_item7_name;
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, ",\n	$name = \\\"\$${name}\\\"");
+			fwrite($fp, ",\n	$name = \\\"\${$name}\\\"");
 			fclose($fp);
 		}
 	}
@@ -717,7 +717,7 @@ if (isset($xml->table[1]['name'])) {
 		$name = $table1_item8_name;
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, ",\n	$name = \\\"\$${name}\\\"");
+			fwrite($fp, ",\n	$name = \\\"\${$name}\\\"");
 			fclose($fp);
 		}
 	}
@@ -726,7 +726,7 @@ if (isset($xml->table[1]['name'])) {
 		$name = $table1_item9_name;
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, ",\n	$name = \\\"\$${name}\\\"");
+			fwrite($fp, ",\n	$name = \\\"\${$name}\\\"");
 			fclose($fp);
 		}
 	}
@@ -735,7 +735,7 @@ if (isset($xml->table[1]['name'])) {
 		$name = $table1_item10_name;
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, ",\n	$name = \\\"\$${name}\\\"");
+			fwrite($fp, ",\n	$name = \\\"\${$name}\\\"");
 			fclose($fp);
 		}
 	}
@@ -744,7 +744,7 @@ if (isset($xml->table[1]['name'])) {
 		$name = $table1_item11_name;
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, ",\n	$name = \\\"\$${name}\\\"");
+			fwrite($fp, ",\n	$name = \\\"\${$name}\\\"");
 			fclose($fp);
 		}
 	}
@@ -753,7 +753,7 @@ if (isset($xml->table[1]['name'])) {
 		$name = $table1_item12_name;
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, ",\n	$name = \\\"\$${name}\\\"");
+			fwrite($fp, ",\n	$name = \\\"\${$name}\\\"");
 			fclose($fp);
 		}
 	}
@@ -762,7 +762,7 @@ if (isset($xml->table[1]['name'])) {
 		$name = $table1_item13_name;
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, ",\n	$name = \\\"\$${name}\\\"");
+			fwrite($fp, ",\n	$name = \\\"\${$name}\\\"");
 			fclose($fp);
 		}
 	}
@@ -771,7 +771,7 @@ if (isset($xml->table[1]['name'])) {
 		$name = $table1_item14_name;
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, ",\n	$name = \\\"\$${name}\\\"");
+			fwrite($fp, ",\n	$name = \\\"\${$name}\\\"");
 			fclose($fp);
 		}
 	}
@@ -780,7 +780,7 @@ if (isset($xml->table[1]['name'])) {
 		$name = $table1_item15_name;
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, ",\n	$name = \\\"\$${name}\\\"");
+			fwrite($fp, ",\n	$name = \\\"\${$name}\\\"");
 			fclose($fp);
 		}
 	}
@@ -831,7 +831,7 @@ if (isset($xml->table[1]['name'])) {
 		$name = $table1_item0_name;
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, "	\$${name} = \$fila['${name}'];\n");
+			fwrite($fp, "	\${$name} = \$fila['{$name}'];\n");
 			fclose($fp);
 		}
 	}
@@ -840,7 +840,7 @@ if (isset($xml->table[1]['name'])) {
 		$name = $table1_item1_name;
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, "	\$${name} = \$fila['${name}'];\n");
+			fwrite($fp, "	\${$name} = \$fila['{$name}'];\n");
 			fclose($fp);
 		}
 	}
@@ -849,7 +849,7 @@ if (isset($xml->table[1]['name'])) {
 		$name = $table1_item2_name;
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, "	\$${name} = \$fila['${name}'];\n");
+			fwrite($fp, "	\${$name} = \$fila['{$name}'];\n");
 			fclose($fp);
 		}
 	}
@@ -858,7 +858,7 @@ if (isset($xml->table[1]['name'])) {
 		$name = $table1_item3_name;
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, "	\$${name} = \$fila['${name}'];\n");
+			fwrite($fp, "	\${$name} = \$fila['{$name}'];\n");
 			fclose($fp);
 		}
 	}
@@ -867,7 +867,7 @@ if (isset($xml->table[1]['name'])) {
 		$name = $table1_item4_name;
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, "	\$${name} = \$fila['${name}'];\n");
+			fwrite($fp, "	\${$name} = \$fila['{$name}'];\n");
 			fclose($fp);
 		}
 	}
@@ -876,7 +876,7 @@ if (isset($xml->table[1]['name'])) {
 		$name = $table1_item5_name;
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, "	\$${name} = \$fila['${name}'];\n");
+			fwrite($fp, "	\${$name} = \$fila['{$name}'];\n");
 			fclose($fp);
 		}
 	}
@@ -885,7 +885,7 @@ if (isset($xml->table[1]['name'])) {
 		$name = $table1_item6_name;
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, "	\$${name} = \$fila['${name}'];\n");
+			fwrite($fp, "	\${$name} = \$fila['{$name}'];\n");
 			fclose($fp);
 		}
 	}
@@ -894,7 +894,7 @@ if (isset($xml->table[1]['name'])) {
 		$name = $table1_item7_name;
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, "	\$${name} = \$fila['${name}'];\n");
+			fwrite($fp, "	\${$name} = \$fila['{$name}'];\n");
 			fclose($fp);
 		}
 	}
@@ -903,7 +903,7 @@ if (isset($xml->table[1]['name'])) {
 		$name = $table1_item8_name;
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, "	\$${name} = \$fila['${name}'];\n");
+			fwrite($fp, "	\${$name} = \$fila['{$name}'];\n");
 			fclose($fp);
 		}
 	}
@@ -912,7 +912,7 @@ if (isset($xml->table[1]['name'])) {
 		$name = $table1_item9_name;
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, "	\$${name} = \$fila['${name}'];\n");
+			fwrite($fp, "	\${$name} = \$fila['{$name}'];\n");
 			fclose($fp);
 		}
 	}
@@ -921,7 +921,7 @@ if (isset($xml->table[1]['name'])) {
 		$name = $table1_item10_name;
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, "	\$${name} = \$fila['${name}'];\n");
+			fwrite($fp, "	\${$name} = \$fila['{$name}'];\n");
 			fclose($fp);
 		}
 	}
@@ -930,7 +930,7 @@ if (isset($xml->table[1]['name'])) {
 		$name = $table1_item11_name;
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, "	\$${name} = \$fila['${name}'];\n");
+			fwrite($fp, "	\${$name} = \$fila['{$name}'];\n");
 			fclose($fp);
 		}
 	}
@@ -939,7 +939,7 @@ if (isset($xml->table[1]['name'])) {
 		$name = $table1_item12_name;
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, "	\$${name} = \$fila['${name}'];\n");
+			fwrite($fp, "	\${$name} = \$fila['{$name}'];\n");
 			fclose($fp);
 		}
 	}
@@ -948,7 +948,7 @@ if (isset($xml->table[1]['name'])) {
 		$name = $table1_item13_name;
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, "	\$${name} = \$fila['${name}'];\n");
+			fwrite($fp, "	\${$name} = \$fila['{$name}'];\n");
 			fclose($fp);
 		}
 	}
@@ -957,7 +957,7 @@ if (isset($xml->table[1]['name'])) {
 		$name = $table1_item14_name;
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, "	\$${name} = \$fila['${name}'];\n");
+			fwrite($fp, "	\${$name} = \$fila['{$name}'];\n");
 			fclose($fp);
 		}
 	}
@@ -966,7 +966,7 @@ if (isset($xml->table[1]['name'])) {
 		$name = $table1_item15_name;
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, "	\$${name} = \$fila['${name}'];\n");
+			fwrite($fp, "	\${$name} = \$fila['{$name}'];\n");
 			fclose($fp);
 		}
 	}
@@ -1000,8 +1000,8 @@ if (isset($xml->table[1]['name'])) {
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
 			fwrite($fp, "print \"  <tr>\\n\";\n");
-			fwrite($fp, "print \"    <td class='right'>${name}:</td>\\n\";\n");
-			fwrite($fp, "print \"    <td class='left'><input type='text' name='${name}' value=\\\"\$${name}\\\" size='40' maxlength='${len}' class='form' required></td>\\n\";\n");
+			fwrite($fp, "print \"    <td class='right'>{$name}:</td>\\n\";\n");
+			fwrite($fp, "print \"    <td class='left'><input type='text' name='{$name}' value=\\\"\${$name}\\\" size='40' maxlength='{$len}' class='form' required></td>\\n\";\n");
 			fwrite($fp, "print \"  </tr>\\n\";\n");
 			fclose($fp);
 		}
@@ -1018,8 +1018,8 @@ if (isset($xml->table[1]['name'])) {
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
 			fwrite($fp, "print \"  <tr>\\n\";\n");
-			fwrite($fp, "print \"    <td class='right'>${name}:</td>\\n\";\n");
-			fwrite($fp, "print \"    <td class='left'><input type='text' name='${name}' value=\\\"\$${name}\\\" size='40' maxlength='${len}' class='form'></td>\\n\";\n");
+			fwrite($fp, "print \"    <td class='right'>{$name}:</td>\\n\";\n");
+			fwrite($fp, "print \"    <td class='left'><input type='text' name='{$name}' value=\\\"\${$name}\\\" size='40' maxlength='{$len}' class='form'></td>\\n\";\n");
 			fwrite($fp, "print \"  </tr>\\n\";\n");
 			fclose($fp);
 		}
@@ -1036,8 +1036,8 @@ if (isset($xml->table[1]['name'])) {
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
 			fwrite($fp, "print \"  <tr>\\n\";\n");
-			fwrite($fp, "print \"    <td class='right'>${name}:</td>\\n\";\n");
-			fwrite($fp, "print \"    <td class='left'><input type='text' name='${name}' value=\\\"\$${name}\\\" size='40' maxlength='${len}' class='form'></td>\\n\";\n");
+			fwrite($fp, "print \"    <td class='right'>{$name}:</td>\\n\";\n");
+			fwrite($fp, "print \"    <td class='left'><input type='text' name='{$name}' value=\\\"\${$name}\\\" size='40' maxlength='{$len}' class='form'></td>\\n\";\n");
 			fwrite($fp, "print \"  </tr>\\n\";\n");
 			fclose($fp);
 		}
@@ -1054,8 +1054,8 @@ if (isset($xml->table[1]['name'])) {
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
 			fwrite($fp, "print \"  <tr>\\n\";\n");
-			fwrite($fp, "print \"    <td class='right'>${name}:</td>\\n\";\n");
-			fwrite($fp, "print \"    <td class='left'><input type='text' name='${name}' value=\\\"\$${name}\\\" size='40' maxlength='${len}' class='form'></td>\\n\";\n");
+			fwrite($fp, "print \"    <td class='right'>{$name}:</td>\\n\";\n");
+			fwrite($fp, "print \"    <td class='left'><input type='text' name='{$name}' value=\\\"\${$name}\\\" size='40' maxlength='{$len}' class='form'></td>\\n\";\n");
 			fwrite($fp, "print \"  </tr>\\n\";\n");
 			fclose($fp);
 		}
@@ -1072,8 +1072,8 @@ if (isset($xml->table[1]['name'])) {
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
 			fwrite($fp, "print \"  <tr>\\n\";\n");
-			fwrite($fp, "print \"    <td class='right'>${name}:</td>\\n\";\n");
-			fwrite($fp, "print \"    <td class='left'><input type='text' name='${name}' value=\\\"\$${name}\\\" size='40' maxlength='${len}' class='form'></td>\\n\";\n");
+			fwrite($fp, "print \"    <td class='right'>{$name}:</td>\\n\";\n");
+			fwrite($fp, "print \"    <td class='left'><input type='text' name='{$name}' value=\\\"\${$name}\\\" size='40' maxlength='{$len}' class='form'></td>\\n\";\n");
 			fwrite($fp, "print \"  </tr>\\n\";\n");
 			fclose($fp);
 		}
@@ -1090,8 +1090,8 @@ if (isset($xml->table[1]['name'])) {
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
 			fwrite($fp, "print \"  <tr>\\n\";\n");
-			fwrite($fp, "print \"    <td class='right'>${name}:</td>\\n\";\n");
-			fwrite($fp, "print \"    <td class='left'><input type='text' name='${name}' value=\\\"\$${name}\\\" size='40' maxlength='${len}' class='form'></td>\\n\";\n");
+			fwrite($fp, "print \"    <td class='right'>{$name}:</td>\\n\";\n");
+			fwrite($fp, "print \"    <td class='left'><input type='text' name='{$name}' value=\\\"\${$name}\\\" size='40' maxlength='{$len}' class='form'></td>\\n\";\n");
 			fwrite($fp, "print \"  </tr>\\n\";\n");
 			fclose($fp);
 		}
@@ -1108,8 +1108,8 @@ if (isset($xml->table[1]['name'])) {
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
 			fwrite($fp, "print \"  <tr>\\n\";\n");
-			fwrite($fp, "print \"    <td class='right'>${name}:</td>\\n\";\n");
-			fwrite($fp, "print \"    <td class='left'><input type='text' name='${name}' value=\\\"\$${name}\\\" size='40' maxlength='${len}' class='form'></td>\\n\";\n");
+			fwrite($fp, "print \"    <td class='right'>{$name}:</td>\\n\";\n");
+			fwrite($fp, "print \"    <td class='left'><input type='text' name='{$name}' value=\\\"\${$name}\\\" size='40' maxlength='{$len}' class='form'></td>\\n\";\n");
 			fwrite($fp, "print \"  </tr>\\n\";\n");
 			fclose($fp);
 		}
@@ -1126,8 +1126,8 @@ if (isset($xml->table[1]['name'])) {
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
 			fwrite($fp, "print \"  <tr>\\n\";\n");
-			fwrite($fp, "print \"    <td class='right'>${name}:</td>\\n\";\n");
-			fwrite($fp, "print \"    <td class='left'><input type='text' name='${name}' value=\\\"\$${name}\\\" size='40' maxlength='${len}' class='form'></td>\\n\";\n");
+			fwrite($fp, "print \"    <td class='right'>{$name}:</td>\\n\";\n");
+			fwrite($fp, "print \"    <td class='left'><input type='text' name='{$name}' value=\\\"\${$name}\\\" size='40' maxlength='{$len}' class='form'></td>\\n\";\n");
 			fwrite($fp, "print \"  </tr>\\n\";\n");
 			fclose($fp);
 		}
@@ -1144,8 +1144,8 @@ if (isset($xml->table[1]['name'])) {
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
 			fwrite($fp, "print \"  <tr>\\n\";\n");
-			fwrite($fp, "print \"    <td class='right'>${name}:</td>\\n\";\n");
-			fwrite($fp, "print \"    <td class='left'><input type='text' name='${name}' value=\\\"\$${name}\\\" size='40' maxlength='${len}' class='form'></td>\\n\";\n");
+			fwrite($fp, "print \"    <td class='right'>{$name}:</td>\\n\";\n");
+			fwrite($fp, "print \"    <td class='left'><input type='text' name='{$name}' value=\\\"\${$name}\\\" size='40' maxlength='{$len}' class='form'></td>\\n\";\n");
 			fwrite($fp, "print \"  </tr>\\n\";\n");
 			fclose($fp);
 		}
@@ -1162,8 +1162,8 @@ if (isset($xml->table[1]['name'])) {
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
 			fwrite($fp, "print \"  <tr>\\n\";\n");
-			fwrite($fp, "print \"    <td class='right'>${name}:</td>\\n\";\n");
-			fwrite($fp, "print \"    <td class='left'><input type='text' name='${name}' value=\\\"\$${name}\\\" size='40' maxlength='${len}' class='form'></td>\\n\";\n");
+			fwrite($fp, "print \"    <td class='right'>{$name}:</td>\\n\";\n");
+			fwrite($fp, "print \"    <td class='left'><input type='text' name='{$name}' value=\\\"\${$name}\\\" size='40' maxlength='{$len}' class='form'></td>\\n\";\n");
 			fwrite($fp, "print \"  </tr>\\n\";\n");
 			fclose($fp);
 		}
@@ -1180,8 +1180,8 @@ if (isset($xml->table[1]['name'])) {
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
 			fwrite($fp, "print \"  <tr>\\n\";\n");
-			fwrite($fp, "print \"    <td class='right'>${name}:</td>\\n\";\n");
-			fwrite($fp, "print \"    <td class='left'><input type='text' name='${name}' value=\\\"\$${name}\\\" size='40' maxlength='${len}' class='form'></td>\\n\";\n");
+			fwrite($fp, "print \"    <td class='right'>{$name}:</td>\\n\";\n");
+			fwrite($fp, "print \"    <td class='left'><input type='text' name='{$name}' value=\\\"\${$name}\\\" size='40' maxlength='{$len}' class='form'></td>\\n\";\n");
 			fwrite($fp, "print \"  </tr>\\n\";\n");
 			fclose($fp);
 		}
@@ -1198,8 +1198,8 @@ if (isset($xml->table[1]['name'])) {
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
 			fwrite($fp, "print \"  <tr>\\n\";\n");
-			fwrite($fp, "print \"    <td class='right'>${name}:</td>\\n\";\n");
-			fwrite($fp, "print \"    <td class='left'><input type='text' name='${name}' value=\\\"\$${name}\\\" size='40' maxlength='${len}' class='form'></td>\\n\";\n");
+			fwrite($fp, "print \"    <td class='right'>{$name}:</td>\\n\";\n");
+			fwrite($fp, "print \"    <td class='left'><input type='text' name='{$name}' value=\\\"\${$name}\\\" size='40' maxlength='{$len}' class='form'></td>\\n\";\n");
 			fwrite($fp, "print \"  </tr>\\n\";\n");
 			fclose($fp);
 		}
@@ -1216,8 +1216,8 @@ if (isset($xml->table[1]['name'])) {
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
 			fwrite($fp, "print \"  <tr>\\n\";\n");
-			fwrite($fp, "print \"    <td class='right'>${name}:</td>\\n\";\n");
-			fwrite($fp, "print \"    <td class='left'><input type='text' name='${name}' value=\\\"\$${name}\\\" size='40' maxlength='${len}' class='form'></td>\\n\";\n");
+			fwrite($fp, "print \"    <td class='right'>{$name}:</td>\\n\";\n");
+			fwrite($fp, "print \"    <td class='left'><input type='text' name='{$name}' value=\\\"\${$name}\\\" size='40' maxlength='{$len}' class='form'></td>\\n\";\n");
 			fwrite($fp, "print \"  </tr>\\n\";\n");
 			fclose($fp);
 		}
@@ -1234,8 +1234,8 @@ if (isset($xml->table[1]['name'])) {
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
 			fwrite($fp, "print \"  <tr>\\n\";\n");
-			fwrite($fp, "print \"    <td class='right'>${name}:</td>\\n\";\n");
-			fwrite($fp, "print \"    <td class='left'><input type='text' name='${name}' value=\\\"\$${name}\\\" size='40' maxlength='${len}' class='form'></td>\\n\";\n");
+			fwrite($fp, "print \"    <td class='right'>{$name}:</td>\\n\";\n");
+			fwrite($fp, "print \"    <td class='left'><input type='text' name='{$name}' value=\\\"\${$name}\\\" size='40' maxlength='{$len}' class='form'></td>\\n\";\n");
 			fwrite($fp, "print \"  </tr>\\n\";\n");
 			fclose($fp);
 		}
@@ -1252,8 +1252,8 @@ if (isset($xml->table[1]['name'])) {
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
 			fwrite($fp, "print \"  <tr>\\n\";\n");
-			fwrite($fp, "print \"    <td class='right'>${name}:</td>\\n\";\n");
-			fwrite($fp, "print \"    <td class='left'><input type='text' name='${name}' value=\\\"\$${name}\\\" size='40' maxlength='${len}' class='form'></td>\\n\";\n");
+			fwrite($fp, "print \"    <td class='right'>{$name}:</td>\\n\";\n");
+			fwrite($fp, "print \"    <td class='left'><input type='text' name='{$name}' value=\\\"\${$name}\\\" size='40' maxlength='{$len}' class='form'></td>\\n\";\n");
 			fwrite($fp, "print \"  </tr>\\n\";\n");
 			fclose($fp);
 		}
@@ -1270,8 +1270,8 @@ if (isset($xml->table[1]['name'])) {
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
 			fwrite($fp, "print \"  <tr>\\n\";\n");
-			fwrite($fp, "print \"    <td class='right'>${name}:</td>\\n\";\n");
-			fwrite($fp, "print \"    <td class='left'><input type='text' name='${name}' value=\\\"\$${name}\\\" size='40' maxlength='${len}' class='form'></td>\\n\";\n");
+			fwrite($fp, "print \"    <td class='right'>{$name}:</td>\\n\";\n");
+			fwrite($fp, "print \"    <td class='left'><input type='text' name='{$name}' value=\\\"\${$name}\\\" size='40' maxlength='{$len}' class='form'></td>\\n\";\n");
 			fwrite($fp, "print \"  </tr>\\n\";\n");
 			fclose($fp);
 		}
@@ -1332,8 +1332,8 @@ if (isset($xml->table[1]['name'])) {
 
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, "\$${name} = \$_POST['${name}'];\n");
-			fwrite($fp, "\$${name} = rtrim(\$${name});\n\n");
+			fwrite($fp, "\${$name} = \$_POST['{$name}'];\n");
+			fwrite($fp, "\${$name} = rtrim(\${$name});\n\n");
 			fclose($fp);
 		}
 	}
@@ -1343,8 +1343,8 @@ if (isset($xml->table[1]['name'])) {
 
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, "\$${name} = \$_POST['${name}'];\n");
-			fwrite($fp, "\$${name} = rtrim(\$${name});\n\n");
+			fwrite($fp, "\${$name} = \$_POST['{$name}'];\n");
+			fwrite($fp, "\${$name} = rtrim(\${$name});\n\n");
 			fclose($fp);
 		}
 	}
@@ -1354,8 +1354,8 @@ if (isset($xml->table[1]['name'])) {
 
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, "\$${name} = \$_POST['${name}'];\n");
-			fwrite($fp, "\$${name} = rtrim(\$${name});\n\n");
+			fwrite($fp, "\${$name} = \$_POST['{$name}'];\n");
+			fwrite($fp, "\${$name} = rtrim(\${$name});\n\n");
 			fclose($fp);
 		}
 	}
@@ -1365,8 +1365,8 @@ if (isset($xml->table[1]['name'])) {
 
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, "\$${name} = \$_POST['${name}'];\n");
-			fwrite($fp, "\$${name} = rtrim(\$${name});\n\n");
+			fwrite($fp, "\${$name} = \$_POST['{$name}'];\n");
+			fwrite($fp, "\${$name} = rtrim(\${$name});\n\n");
 			fclose($fp);
 		}
 	}
@@ -1376,8 +1376,8 @@ if (isset($xml->table[1]['name'])) {
 
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, "\$${name} = \$_POST['${name}'];\n");
-			fwrite($fp, "\$${name} = rtrim(\$${name});\n\n");
+			fwrite($fp, "\${$name} = \$_POST['{$name}'];\n");
+			fwrite($fp, "\${$name} = rtrim(\${$name});\n\n");
 			fclose($fp);
 		}
 	}
@@ -1387,8 +1387,8 @@ if (isset($xml->table[1]['name'])) {
 
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, "\$${name} = \$_POST['${name}'];\n");
-			fwrite($fp, "\$${name} = rtrim(\$${name});\n\n");
+			fwrite($fp, "\${$name} = \$_POST['{$name}'];\n");
+			fwrite($fp, "\${$name} = rtrim(\${$name});\n\n");
 			fclose($fp);
 		}
 	}
@@ -1398,8 +1398,8 @@ if (isset($xml->table[1]['name'])) {
 
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, "\$${name} = \$_POST['${name}'];\n");
-			fwrite($fp, "\$${name} = rtrim(\$${name});\n\n");
+			fwrite($fp, "\${$name} = \$_POST['{$name}'];\n");
+			fwrite($fp, "\${$name} = rtrim(\${$name});\n\n");
 			fclose($fp);
 		}
 	}
@@ -1409,8 +1409,8 @@ if (isset($xml->table[1]['name'])) {
 
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, "\$${name} = \$_POST['${name}'];\n");
-			fwrite($fp, "\$${name} = rtrim(\$${name});\n\n");
+			fwrite($fp, "\${$name} = \$_POST['{$name}'];\n");
+			fwrite($fp, "\${$name} = rtrim(\${$name});\n\n");
 			fclose($fp);
 		}
 	}
@@ -1420,8 +1420,8 @@ if (isset($xml->table[1]['name'])) {
 
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, "\$${name} = \$_POST['${name}'];\n");
-			fwrite($fp, "\$${name} = rtrim(\$${name});\n\n");
+			fwrite($fp, "\${$name} = \$_POST['{$name}'];\n");
+			fwrite($fp, "\${$name} = rtrim(\${$name});\n\n");
 			fclose($fp);
 		}
 	}
@@ -1431,8 +1431,8 @@ if (isset($xml->table[1]['name'])) {
 
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, "\$${name} = \$_POST['${name}'];\n");
-			fwrite($fp, "\$${name} = rtrim(\$${name});\n\n");
+			fwrite($fp, "\${$name} = \$_POST['{$name}'];\n");
+			fwrite($fp, "\${$name} = rtrim(\${$name});\n\n");
 			fclose($fp);
 		}
 	}
@@ -1442,8 +1442,8 @@ if (isset($xml->table[1]['name'])) {
 
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, "\$${name} = \$_POST['${name}'];\n");
-			fwrite($fp, "\$${name} = rtrim(\$${name});\n\n");
+			fwrite($fp, "\${$name} = \$_POST['{$name}'];\n");
+			fwrite($fp, "\${$name} = rtrim(\${$name});\n\n");
 			fclose($fp);
 		}
 	}
@@ -1453,8 +1453,8 @@ if (isset($xml->table[1]['name'])) {
 
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, "\$${name} = \$_POST['${name}'];\n");
-			fwrite($fp, "\$${name} = rtrim(\$${name});\n\n");
+			fwrite($fp, "\${$name} = \$_POST['{$name}'];\n");
+			fwrite($fp, "\${$name} = rtrim(\${$name});\n\n");
 			fclose($fp);
 		}
 	}
@@ -1464,8 +1464,8 @@ if (isset($xml->table[1]['name'])) {
 
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, "\$${name} = \$_POST['${name}'];\n");
-			fwrite($fp, "\$${name} = rtrim(\$${name});\n\n");
+			fwrite($fp, "\${$name} = \$_POST['{$name}'];\n");
+			fwrite($fp, "\${$name} = rtrim(\${$name});\n\n");
 			fclose($fp);
 		}
 	}
@@ -1475,8 +1475,8 @@ if (isset($xml->table[1]['name'])) {
 
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, "\$${name} = \$_POST['${name}'];\n");
-			fwrite($fp, "\$${name} = rtrim(\$${name});\n\n");
+			fwrite($fp, "\${$name} = \$_POST['{$name}'];\n");
+			fwrite($fp, "\${$name} = rtrim(\${$name});\n\n");
 			fclose($fp);
 		}
 	}
@@ -1486,8 +1486,8 @@ if (isset($xml->table[1]['name'])) {
 
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, "\$${name} = \$_POST['${name}'];\n");
-			fwrite($fp, "\$${name} = rtrim(\$${name});\n\n");
+			fwrite($fp, "\${$name} = \$_POST['{$name}'];\n");
+			fwrite($fp, "\${$name} = rtrim(\${$name});\n\n");
 			fclose($fp);
 		}
 	}
@@ -1497,8 +1497,8 @@ if (isset($xml->table[1]['name'])) {
 
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, "\$${name} = \$_POST['${name}'];\n");
-			fwrite($fp, "\$${name} = rtrim(\$${name});\n\n");
+			fwrite($fp, "\${$name} = \$_POST['{$name}'];\n");
+			fwrite($fp, "\${$name} = rtrim(\${$name});\n\n");
 			fclose($fp);
 		}
 	}
@@ -1787,7 +1787,7 @@ if (isset($xml->table[1]['name'])) {
 			fwrite($fp, "	\$sql = \"CREATE TABLE \$table1 (\";\n");
 			fwrite($fp, "	\$sql .= \" ID1 int(12) NOT NULL AUTO_INCREMENT,\";\n");
 
-			fwrite($fp, "	\$sql .= \" ${name} ${type} COLLATE $collate ${value},\";\n");
+			fwrite($fp, "	\$sql .= \" {$name} {$type} COLLATE $collate {$value},\";\n");
 			fclose($fp);
 		}
 	}
@@ -1799,7 +1799,7 @@ if (isset($xml->table[1]['name'])) {
 
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, "	\$sql .= \" ${name} ${type} COLLATE $collate ${value},\";\n");
+			fwrite($fp, "	\$sql .= \" {$name} {$type} COLLATE $collate {$value},\";\n");
 			fclose($fp);
 		}
 	}
@@ -1811,7 +1811,7 @@ if (isset($xml->table[1]['name'])) {
 
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, "	\$sql .= \" ${name} ${type} COLLATE $collate ${value},\";\n");
+			fwrite($fp, "	\$sql .= \" {$name} {$type} COLLATE $collate {$value},\";\n");
 			fclose($fp);
 		}
 	}
@@ -1822,7 +1822,7 @@ if (isset($xml->table[1]['name'])) {
 
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, "	\$sql .= \" ${name} ${type} COLLATE $collate ${value},\";\n");
+			fwrite($fp, "	\$sql .= \" {$name} {$type} COLLATE $collate {$value},\";\n");
 			fclose($fp);
 		}
 	}
@@ -1833,7 +1833,7 @@ if (isset($xml->table[1]['name'])) {
 
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, "	\$sql .= \" ${name} ${type} COLLATE $collate ${value},\";\n");
+			fwrite($fp, "	\$sql .= \" {$name} {$type} COLLATE $collate {$value},\";\n");
 			fclose($fp);
 		}
 	}
@@ -1844,7 +1844,7 @@ if (isset($xml->table[1]['name'])) {
 
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, "	\$sql .= \" ${name} ${type} COLLATE $collate ${value},\";\n");
+			fwrite($fp, "	\$sql .= \" {$name} {$type} COLLATE $collate {$value},\";\n");
 			fclose($fp);
 		}
 	}
@@ -1855,7 +1855,7 @@ if (isset($xml->table[1]['name'])) {
 
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, "	\$sql .= \" ${name} ${type} COLLATE $collate ${value},\";\n");
+			fwrite($fp, "	\$sql .= \" {$name} {$type} COLLATE $collate {$value},\";\n");
 			fclose($fp);
 		}
 	}
@@ -1866,7 +1866,7 @@ if (isset($xml->table[1]['name'])) {
 
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, "	\$sql .= \" ${name} ${type} COLLATE $collate ${value},\";\n");
+			fwrite($fp, "	\$sql .= \" {$name} {$type} COLLATE $collate {$value},\";\n");
 			fclose($fp);
 		}
 	}
@@ -1877,7 +1877,7 @@ if (isset($xml->table[1]['name'])) {
 
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, "	\$sql .= \" ${name} ${type} COLLATE $collate ${value},\";\n");
+			fwrite($fp, "	\$sql .= \" {$name} {$type} COLLATE $collate {$value},\";\n");
 			fclose($fp);
 		}
 	}
@@ -1888,7 +1888,7 @@ if (isset($xml->table[1]['name'])) {
 
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, "	\$sql .= \" ${name} ${type} COLLATE $collate ${value},\";\n");
+			fwrite($fp, "	\$sql .= \" {$name} {$type} COLLATE $collate {$value},\";\n");
 			fclose($fp);
 		}
 	}
@@ -1899,7 +1899,7 @@ if (isset($xml->table[1]['name'])) {
 
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, "	\$sql .= \" ${name} ${type} COLLATE $collate ${value},\";\n");
+			fwrite($fp, "	\$sql .= \" {$name} {$type} COLLATE $collate {$value},\";\n");
 			fclose($fp);
 		}
 	}
@@ -1910,7 +1910,7 @@ if (isset($xml->table[1]['name'])) {
 
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, "	\$sql .= \" ${name} ${type} COLLATE $collate ${value},\";\n");
+			fwrite($fp, "	\$sql .= \" {$name} {$type} COLLATE $collate {$value},\";\n");
 			fclose($fp);
 		}
 	}
@@ -1921,7 +1921,7 @@ if (isset($xml->table[1]['name'])) {
 
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, "	\$sql .= \" ${name} ${type} COLLATE $collate ${value},\";\n");
+			fwrite($fp, "	\$sql .= \" {$name} {$type} COLLATE $collate {$value},\";\n");
 			fclose($fp);
 		}
 	}
@@ -1932,7 +1932,7 @@ if (isset($xml->table[1]['name'])) {
 
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, "	\$sql .= \" ${name} ${type} COLLATE $collate ${value},\";\n");
+			fwrite($fp, "	\$sql .= \" {$name} {$type} COLLATE $collate {$value},\";\n");
 			fclose($fp);
 		}
 	}
@@ -1943,7 +1943,7 @@ if (isset($xml->table[1]['name'])) {
 
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, "	\$sql .= \" ${name} ${type} COLLATE $collate ${value},\";\n");
+			fwrite($fp, "	\$sql .= \" {$name} {$type} COLLATE $collate {$value},\";\n");
 			fclose($fp);
 		}
 	}
@@ -1955,7 +1955,7 @@ if (isset($xml->table[1]['name'])) {
 
 		$fp = fopen("$arxiu", "a");
 		if ($fp) {
-			fwrite($fp, "	\$sql .= \" ${name} ${type} COLLATE $collate ${value},\";\n");
+			fwrite($fp, "	\$sql .= \" {$name} {$type} COLLATE $collate {$value},\";\n");
 			fclose($fp);
 		}
 	}

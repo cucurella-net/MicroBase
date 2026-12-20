@@ -1,5 +1,5 @@
 <?php
-# Copyright © 2017-2022, Carles Bataller Cucurella  <cucurella@gmail.com>
+# Copyright © 2017-2025, Carles Bataller Cucurella  <cucurella@gmail.com>
 # http://www.cucurella.net/soft/microbase/
 # Released under the license GPL 2.0
 
@@ -21,7 +21,7 @@ if (isset($argv[1])) {
 
 
 // SCHEME file
-$arxiu = "${project}/SCHEME.xml";
+$arxiu = "{$project}/SCHEME.xml";
 if (! file_exists("$arxiu")) {
 	print "ERROR: File '$arxiu' NOT FOUND !\n";
 	print "Please run: php GO.php \"$project\"\n\n";
@@ -49,7 +49,7 @@ $collate = $xml[0]['collate'];
 // make config
 
 // file
-$config = "${project}/config.inc.php";
+$config = "{$project}/config.inc.php";
 
 require("make_config.inc.php");
 make_config($db_name, $db_user, $db_passwd, $config, $project);
@@ -115,7 +115,7 @@ function get_URL() {
 $URL = get_URL();
 
 print "OK.\n\nNow, go to...\n";
-print "${URL}/${project}/\n";
+print "{$URL}/{$project}/\n";
 print "with a browser !\n\n";
 
 ?>
